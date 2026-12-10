@@ -3,9 +3,9 @@ This is a Repository for my Modding website
 The Goal is to bring easy and reliable Guides in different Languages
 
 ### Links
-[This Repository](https://github.com/Gamesandmore-Youtube/gamesandmore.eu-modding)
-[Modding website](https://www.gamesandmore.eu/modding/)
-[My Website (German only)](https://www.gamesandmore.eu)
+- [This Repository](https://github.com/Gamesandmore-Youtube/gamesandmore.eu-modding)
+- [Modding website](https://www.gamesandmore.eu/modding/)
+- [My Website (German only)](https://www.gamesandmore.eu)
 
 ### Current Plans
 FAQ for easy Answers 
