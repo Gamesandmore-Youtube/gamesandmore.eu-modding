@@ -15,6 +15,7 @@ Nintendo Switch Serial Checker
 
 ### Download
 All Files in this Repo are designed so they can easily work on a Webserver 
+
 do note, that the files are in /modding on my Webserver so directories might need to be modified for own usage
 Versions with "fixed" directories are Planned in the Releases Tab
 
