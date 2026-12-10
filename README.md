@@ -25,7 +25,7 @@ Versions with "fixed" directories are Planned in the Releases Tab
 
 For cloning the Repository use the following command
 ```
-git clone https://github.com/Gamesandmore-Youtube/gamesandmore.eu-modding
+git clone https://github.com/Gamesandmore-Youtube/gamesandmore.eu-modding.git
 ```
 
 
