@@ -23,6 +23,12 @@ do note, that the files are in /modding on my Webserver so directories might nee
 
 Versions with "fixed" directories are Planned in the Releases Tab
 
+For cloning the Repository use the following command
+```
+git clone https://github.com/Gamesandmore-Youtube/gamesandmore.eu-modding
+```
+
+
 ### Issues
 Issues should be filed in the [Issues Tab](https://github.com/Gamesandmore-Youtube/gamesandmore.eu-modding/issues)
 
