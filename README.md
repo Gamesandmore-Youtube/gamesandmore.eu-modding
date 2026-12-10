@@ -9,20 +9,26 @@ The Goal is to bring easy and reliable Guides in different Languages
 
 ### Current Plans
 FAQ for easy Answers 
+
 Modding Guides (CFW; Game Mods; Homebrew Software; Hardware Guides)
+
 Dictionary for Terms used in the Modding Community
+
 Nintendo Switch Serial Checker
 
 ### Download
 All Files in this Repo are designed so they can easily work on a Webserver 
 
 do note, that the files are in /modding on my Webserver so directories might need to be modified for own usage
+
 Versions with "fixed" directories are Planned in the Releases Tab
 
 ### Issues
 Issues should be filed in the [Issues Tab](https://github.com/Gamesandmore-Youtube/gamesandmore.eu-modding/issues)
+
 In the future there will also be a List of current Issues so you can check before filing a already known Issue
 
 ### Languages
 Currently only German is supported and because of the Website currently being developed it isn't completed
+
 In the future it is planned to add both english and spanish as languages
