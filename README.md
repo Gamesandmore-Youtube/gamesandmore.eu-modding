@@ -8,13 +8,15 @@ The Goal is to bring easy and reliable Guides in different Languages
 - [My Website (German only)](https://www.gamesandmore.eu)
 
 ### Current Plans
-FAQ for easy Answers 
+- FAQ for easy Answers 
 
-Modding Guides (CFW; Game Mods; Homebrew Software; Hardware Guides)
+- Modding Guides (CFW; Game Mods; Homebrew Software; Hardware Guides)
 
-Dictionary for Terms used in the Modding Community
+- Dictionary for Terms used in the Modding Community
 
-Nintendo Switch Serial Checker
+- Nintendo Switch Serial Checker
+
+- Webapp for offline usage
 
 ### Download
 All Files in this Repo are designed so they can easily work on a Webserver 
