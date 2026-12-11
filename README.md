@@ -28,6 +28,11 @@ For cloning the Repository use the following command
 git clone https://github.com/Gamesandmore-Youtube/gamesandmore.eu-modding.git
 ```
 
+I also regularly release the files in a zip format on the releases tab if you want to use an older Version
+```
+https://github.com/Gamesandmore-Youtube/gamesandmore.eu-modding/releases/latest
+````
+
 
 ### Issues
 Issues should be filed in the [Issues Tab](https://github.com/Gamesandmore-Youtube/gamesandmore.eu-modding/issues)
