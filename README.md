@@ -33,8 +33,13 @@ git clone https://github.com/Gamesandmore-Youtube/gamesandmore.eu-modding.git
 I also regularly release the files in a zip format on the releases tab if you want to use an older Version
 ```
 https://github.com/Gamesandmore-Youtube/gamesandmore.eu-modding/releases/latest
-````
+```
 
+### Progess
+Progress can currently be seen on the following Projects
+- [gamesandmore.eu-modding progress](https://github.com/users/Supergamer45550/projects/4/views/1)
+- [gamesandmore.eu-modding Switch 1 Guide progress](https://github.com/users/Supergamer45550/projects/6/views/3)
+- [gamesandmore.eu-modding Wii U Guide progress](https://github.com/users/Supergamer45550/projects/5/views/1)
 
 ### Issues
 Issues should be filed in the [Issues Tab](https://github.com/Gamesandmore-Youtube/gamesandmore.eu-modding/issues)
